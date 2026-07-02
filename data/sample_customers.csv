@@ -1,0 +1,6 @@
+customer_id,name,email,state,total_spent
+1,Ana Rivera,ana@example.com,CA,120.5
+2,Marcus Lee,marcus@example.com,NV,89.99
+3,Jada Smith,,CA,240
+4,Owen Kim,owen@example.com,AZ,
+4,Owen Kim,owen@example.com,AZ,
