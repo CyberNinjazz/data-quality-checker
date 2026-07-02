@@ -27,6 +27,10 @@ df = pd.read_csv(data_file)
 print (df)
 
 # %%
+print()
+print("Data Quality Report")
+print("-" * 25)
+print()
 
 print(df.shape)
 print()
@@ -35,7 +39,7 @@ print(df.head())
 print()
 print()
 print(df.dtypes)
-
+print()
 print(df.isna().sum())
 
 # %%
